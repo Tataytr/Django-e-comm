@@ -71,6 +71,8 @@ class CheckoutView(View):
             messages.info(self.request, "You do not have an active order")
             return redirect("core:checkout")
 
+            # THE VIEW USES THAT SLUG TO LOOK UP TO THE ITEM IN THE DAATABASE
+
     def post(self, *args, **kwargs):
         form = CheckoutForm(self.request.POST or None)
         try:
